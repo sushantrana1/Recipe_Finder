@@ -138,7 +138,7 @@ export default function Home() {
         </div>
 
         {/* Categories */}
-        <div className="grid grid-cols-3 gap-3 sm:flex sm:gap-4 sm:overflow-x-auto sm:pb-3">
+        <div className="grid grid-cols-2 gap-3 sm:flex sm:gap-4 sm:overflow-x-auto sm:pb-3">
           {categories.map((category) => (
             <CategoryCard
               key={category}
