@@ -80,5 +80,7 @@ The application is optimized for different screen sizes:
 
 The category section, recipe cards, navigation, search bar, filters, and favorites page adapt to smaller screens.
 
+---
+Image:- <img width="1350" height="588" alt="image" src="https://github.com/user-attachments/assets/6e74fcee-535b-4de7-8a69-68c51eff7b7f" />
 
 
