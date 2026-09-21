@@ -7,6 +7,12 @@ FlavorFind helps users discover delicious recipes, search for meals, explore dif
 The project focuses on creating a clean, responsive, and user-friendly frontend experience using modern React development practices.
 
 ---
+## Live Deploy: https://recipe-finder-three-zeta.vercel.app/
+
+The category section, recipe cards, navigation, search bar, filters, and favorites page adapt to smaller screens.
+
+---
+Image:- <img width="1350" height="588" alt="image" src="https://github.com/user-attachments/assets/6e74fcee-535b-4de7-8a69-68c51eff7b7f" />
 
 ## ✨ Features
 
@@ -78,9 +84,7 @@ The application is optimized for different screen sizes:
 - 💻 Laptop
 - 🖥️ Desktop
 
-The category section, recipe cards, navigation, search bar, filters, and favorites page adapt to smaller screens.
 
----
-Image:- <img width="1350" height="588" alt="image" src="https://github.com/user-attachments/assets/6e74fcee-535b-4de7-8a69-68c51eff7b7f" />
+
 
 
